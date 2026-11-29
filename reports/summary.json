@@ -1,0 +1,7 @@
+{
+  "static_mean_roc_auc": 0.817,
+  "retrained_mean_roc_auc": 0.824,
+  "static_months_below_min": 5,
+  "retrained_months_below_min": 3,
+  "retrains": 3
+}

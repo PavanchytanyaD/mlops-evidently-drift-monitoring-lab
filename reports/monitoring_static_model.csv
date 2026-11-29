@@ -1,0 +1,13 @@
+month,model_version,rows,up_rate,drifted_columns,drift_share,drifted,roc_auc,accuracy,f1,decision
+1998-01,v1,1488,0.39,2,0.286,"nswprice, transfer",0.675,0.612,0.342,retrain
+1998-02,v1,1344,0.39,4,0.571,"nswdemand, nswprice, transfer, vicdemand",0.732,0.679,0.516,retrain
+1998-03,v1,1488,0.465,4,0.571,"nswdemand, nswprice, transfer, vicdemand",0.773,0.616,0.45,drift warning
+1998-04,v1,1440,0.392,4,0.571,"nswdemand, nswprice, transfer, vicdemand",0.734,0.694,0.532,retrain
+1998-05,v1,1488,0.319,4,0.571,"nswdemand, nswprice, transfer, vicdemand",0.714,0.668,0.53,retrain
+1998-06,v1,1440,0.34,4,0.571,"nswdemand, nswprice, transfer, vicdemand",0.746,0.66,0.574,retrain
+1998-07,v1,1488,0.45,5,0.714,"nswdemand, nswprice, transfer, vicdemand, vicprice",0.867,0.634,0.708,drift warning
+1998-08,v1,1488,0.549,5,0.714,"nswdemand, nswprice, transfer, vicdemand, vicprice",0.901,0.754,0.817,drift warning
+1998-09,v1,1440,0.526,5,0.714,"nswdemand, nswprice, transfer, vicdemand, vicprice",0.935,0.831,0.856,drift warning
+1998-10,v1,1488,0.43,4,0.571,"nswdemand, nswprice, transfer, vicdemand",0.919,0.797,0.799,drift warning
+1998-11,v1,1440,0.403,4,0.571,"nswdemand, nswprice, transfer, vicdemand",0.87,0.775,0.743,drift warning
+1998-12,v1,288,0.486,6,0.857,"day, nswdemand, nswprice, transfer, vicdemand, vicprice",0.944,0.726,0.771,drift warning
