@@ -1,0 +1,6 @@
+evidently==0.7.23
+joblib==1.6.0
+numpy==2.4.6
+# evidently 0.7 does not work with pandas 3 yet
+pandas==2.3.3
+scikit-learn==1.9.1
